@@ -93,56 +93,9 @@ P_3 = -20.6\text{ dB}, \quad
 P_4 = -48.2\text{ dB}
 $$
 
-### 1. Insertion Loss (dB)
 
-$$
-\text{Insertion Loss} = P_1 - P_2
-$$
+<img width="900" height="1199" alt="image" src="https://github.com/user-attachments/assets/1fbeeb3f-dee5-405e-bd73-c5b1dac90d2c" />
 
-$$
-= (-10.5) - (-11.8) = \mathbf{1.3\text{ dB}}
-$$
-
-### 2. Coupling Factor (dB)
-
-$$
-\text{Coupling Factor} = P_1 - P_3
-$$
-
-$$
-= (-10.5) - (-20.6) = \mathbf{10.1\text{ dB}}
-$$
-
-### 3. Isolation (dB)
-
-$$
-\text{Isolation} = P_1 - P_4
-$$
-
-$$
-= (-10.5) - (-48.2) = \mathbf{37.7\text{ dB}}
-$$
-
-### 4. Directivity (dB)
-
-$$
-\text{Directivity} = P_3 - P_4
-$$
-
-$$
-= (-20.6) - (-48.2) = \mathbf{27.6\text{ dB}}
-$$
-
-**Verification:**
-
-$$
-\text{Directivity}
-= \text{Isolation} - \text{Coupling Factor}
-$$
-
-$$
-= 37.7 - 10.1 = \mathbf{27.6\text{ dB}}
-$$
 
 ## Precautions
 
