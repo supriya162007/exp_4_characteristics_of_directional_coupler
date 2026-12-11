@@ -94,7 +94,8 @@ P_4 = -48.2\text{ dB}
 $$
 
 
-![Uploading image.png…]()
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/e5d5f97a-27bb-4bc8-bed3-56fcfde20f69" />
+
 
 
 
