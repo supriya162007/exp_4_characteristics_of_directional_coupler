@@ -94,7 +94,8 @@ P_4 = -48.2\text{ dB}
 $$
 
 
-<img width="900" height="1199" alt="image" src="https://github.com/user-attachments/assets/1fbeeb3f-dee5-405e-bd73-c5b1dac90d2c" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/798a68a5-8e45-4384-9e7b-7686089a1f59" />
+
 
 
 ## Precautions
